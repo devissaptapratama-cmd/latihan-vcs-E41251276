@@ -1,12 +1,16 @@
-# latihan-vcs-E41251276
-Nama :
-Devis Sapta Pratama
+# Latihan Version Control - Devis Sapta Pratama
 
-NIM :
-E41251276
+## Informasi Mahasiswa
+- **Nama** Devis Sapta Pratama
+- **NIM:** 20240001
+- **Kelas:** Golongan D/3.3
+- **Mata Kuliah:** Standarisasi Coding
 
-Program Studi :
-Teknik Informatika
+## Deskripsi Proyek
+Repository ini dibuat untuk memenuhi Tugas 1 mata kuliah
+Standarisasi Coding tentang Pengenalan Version Control dan Git.
 
-Deskripsi Singkat Proyek :
-Ini adalah proyek dari tugas pertemuan ke 9
+## Tujuan
+- Memahami alur kerja dasar Git (init, add, commit, log)
+- Menerapkan standar penulisan commit message (Conventional Commits)
+- Menggunakan `.gitignore` untuk mengecualikan file tertentu
