@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Latihan Version Control - Devis Sapta Pratama
 ## Informasi Mahasiswa
 - **Nama:** Devis Sapta Pratama
@@ -18,3 +19,6 @@ Standarisasi Coding tentang Pengenalan Version Control dan Git.
 1. Commit 1: Membuat README awal
 2. Commit 2: Menambahkan .gitignore
 3. Commit 3: Menambahkan bagian riwayat pengembangan
+=======
+
+>>>>>>> f239ac5feab71bc55553b3ed7d65b20f918dde89
